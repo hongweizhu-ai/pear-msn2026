@@ -1,0 +1,160 @@
+{
+  "format": "pear-job-residual-ppo-seed-tape-domain-v2",
+  "historical_domains_reused": false,
+  "algorithm_seeds": {
+    "pilot": [
+      58000101,
+      58000102,
+      58000103
+    ],
+    "formal": [
+      58000101,
+      58000102,
+      58000103,
+      58000104,
+      58000105
+    ]
+  },
+  "train": {
+    "learner_split": "train",
+    "environment_seed_range": [
+      58100000,
+      58199999
+    ],
+    "pairing_seeds": [
+      58010001,
+      58010002,
+      58010003,
+      58010004,
+      58010005
+    ]
+  },
+  "validation": {
+    "learner_split": "validation",
+    "environment_seed_range": [
+      59100000,
+      59199999
+    ],
+    "pairing_seeds": [
+      59010001,
+      59010002
+    ]
+  },
+  "test": {
+    "learner_split": "test",
+    "environment_seed_range": [
+      60100000,
+      60199999
+    ],
+    "pairing_seeds": [
+      60010001,
+      60010002
+    ],
+    "opened": false,
+    "materialization_status": "sealed",
+    "open_only_at_gate": "G8",
+    "repeat_allowed": false
+  },
+  "exact_tape_blueprints": {
+    "g3_headroom_discovery": {
+      "dataset_scope": "outer-validation",
+      "environment_seed_base": 61100000,
+      "pairing_seeds": [
+        61010001,
+        61010002
+      ],
+      "tape_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "materialization_status": "planned"
+    },
+    "g3_headroom_confirmation": {
+      "dataset_scope": "outer-test",
+      "environment_seed_base": 62100000,
+      "pairing_seeds": [
+        62010001,
+        62010002
+      ],
+      "tape_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "materialization_status": "planned"
+    },
+    "g5_development_validation": {
+      "dataset_scope": "learner-validation",
+      "environment_seed_base": 59100000,
+      "pairing_seeds": [
+        59010001,
+        59010002
+      ],
+      "tape_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "materialization_status": "planned"
+    },
+    "g7_formal_validation": {
+      "dataset_scope": "learner-validation",
+      "environment_seed_base": 59100000,
+      "pairing_seeds": [
+        59010001,
+        59010002
+      ],
+      "tape_indices": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "materialization_status": "planned"
+    },
+    "g8_one_shot_learner_test": {
+      "dataset_scope": "learner-test",
+      "environment_seed_base": 60100000,
+      "pairing_seeds": [
+        60010001,
+        60010002
+      ],
+      "tape_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "materialization_status": "sealed"
+    }
+  },
+  "tape_identity": {
+    "environment_seed_formula": "environment_seed_base + scenario_index * 1000 + tape_index",
+    "profile_seed_equals_environment_seed": true,
+    "id_format": "stage/sNN-scenario/tNNNN/pPAIRING_SEED",
+    "content_hashes_before_materialization": null
+  },
+  "fairness": {
+    "shared_evaluation_tape_across_methods": true,
+    "policy_rng_separate_from_environment_rng": true,
+    "checkpoint_selection_uses_test": false,
+    "g5_and_g7_validation_tape_indices_disjoint": true
+  }
+}

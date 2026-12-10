@@ -1,0 +1,25 @@
+{
+  "format": "pear-job-residual-ppo-scenario-freeze-v1",
+  "formal_controls": [
+    "uniform-light",
+    "uniform-heavy",
+    "hotspot",
+    "tight-deadline",
+    "sparse-ring-rate-stress"
+  ],
+  "causal_ladder": ["H0", "H-DAG", "H-DEV", "H-BURST", "H-FULL"],
+  "permutation_control_required": true,
+  "scenario_selection_uses_algorithm_results": false,
+  "memory_heavy_v1": {
+    "status": "EXCLUDED_PRE_ALGORITHM",
+    "known_issue": "some profiles have no legal whole-Job destination under the prior normalized-deadline denominator",
+    "evidence": [
+      "20260723-hdag-canary-v2-6ae4a46",
+      "20260723-hdag-canary-diagnostic-v3-6ae4a46"
+    ],
+    "failure_stage": "STOP_DATA_GATE before oracle or policy execution",
+    "formal_panel_inclusion": false,
+    "allowed_future_resolution": "a separately versioned memory-heavy-v2 protocol before any v2 algorithm result",
+    "forbidden_resolution": "seed replacement, offending-profile deletion, post-result filtering, or retroactive inclusion"
+  }
+}

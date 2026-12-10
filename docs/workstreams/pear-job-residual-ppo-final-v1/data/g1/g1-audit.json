@@ -1,0 +1,109 @@
+{
+  "format": "pear-job-residual-ppo-g1-data-audit-v1",
+  "learner_test_opened": false,
+  "protocol_file_sha256": "ec5fe6ff30245899b39ea03defed918954dd89c16a75f7ff47cc3f2faf494380",
+  "rebuild_data": false,
+  "seed_domains": {
+    "learner_test_environment_seed_range": [
+      60100000,
+      60199999
+    ],
+    "learner_test_pairing_seeds": [
+      60010001,
+      60010002
+    ],
+    "pilot_algorithm_seeds": [
+      58000101,
+      58000102,
+      58000103
+    ],
+    "train_environment_seed_range": [
+      58100000,
+      58199999
+    ],
+    "train_pairing_seeds": [
+      58010001,
+      58010002,
+      58010003,
+      58010004,
+      58010005
+    ],
+    "training_algorithm_seeds": [
+      58000101,
+      58000102,
+      58000103,
+      58000104,
+      58000105
+    ],
+    "validation_environment_seed_range": [
+      59100000,
+      59199999
+    ],
+    "validation_pairing_seeds": [
+      59010001,
+      59010002
+    ]
+  },
+  "semantic_sha256": "3a2fd6aa0e86a1d2a3ac50933eb701ec938e0791cd744db8a90622d23063dd82",
+  "source_file_sha256": {
+    "v2018": {
+      "dag_lib.pkl": "cc64af99601df7bb6fc641168808ef7985c53e8d63489746fc632065dc99b8af",
+      "profile.md": "e573e843c99e196d123c5476ebc1449b8153383d00a189e48eb0cb6b0671bfd3",
+      "source_manifest.json": "73c578967a3596c9b52c6811fa84db83b808998344c990dba9eae1ee8ca9d082"
+    },
+    "v2020": {
+      "arrival_profile_5min.csv": "cae585784bcc1589b61ea828d79e887eea29ebdba8b49eb4218becdb6c5e8586",
+      "device_profiles.csv": "ba2a3b0bb6b94753f71b748cab6fa16008acc610f2a95b6d193e06a32b058002",
+      "manifest.json": "712918596c27451aa7c1fed1cd3d6ebc9fb85a0608350e5fa48c5516325eac1b",
+      "pool_statistics.json": "bdacdf490e11d5d74bc118592efdcfb82f02c5cb85d14af58140702043d16457",
+      "population_normalization.json": "042954267a925fc5802d2a82f64ec13428b6495a1735e76c9f399953541ac4f3",
+      "profile_index.json": "faa9bb3599d4957fc9fde59f8ee7f520f0bfdf8ce685dde196f920d5f3afac71",
+      "profile_provenance.csv": "7fe29f95c606151a4f6948578ea8968970cee50aeee85c0d6a56c01f7a5b4919",
+      "task_profiles.csv": "d470fb11db15ed12ceac00ce518a2597f1d957cd4ef980168be3fde65e80f481"
+    }
+  },
+  "source_group_leakage_zero": true,
+  "split_artifact_file_sha256": {
+    "v2018-learner-nested-split.json": "4412ecc4a16e4f9361c9a70d96c6a9cdde488ed380d8e38fccd15ea6c7045f4f",
+    "v2018-outer-split.json": "10fdfea408e881fe45aca237be706caf762342db504b24bf88a33cdc31d37718",
+    "v2020-learner-nested-split.json": "22f8fc79abe8f2eca1f4548858583cb4dabde82064170fb24356117bdbe2ba43",
+    "v2020-source-group-audit.json": "9f4da32f2bba76e9e56c67ffdb876a6d6ebd6f9d18d72f21672bdfe07e27edee"
+  },
+  "status": "G1_PASS",
+  "topology_group_leakage_zero": true,
+  "v2018_learner_split_group_counts": {
+    "test": 149,
+    "train": 596,
+    "validation": 149
+  },
+  "v2018_learner_split_record_counts": {
+    "test": 368,
+    "train": 1578,
+    "validation": 425
+  },
+  "v2018_outer_split_group_counts": {
+    "test": 224,
+    "train": 894,
+    "validation": 223
+  },
+  "v2018_outer_split_record_counts": {
+    "test": 493,
+    "train": 2371,
+    "validation": 778
+  },
+  "v2020_learner_split_group_counts": {
+    "test": 255,
+    "train": 1014,
+    "validation": 253
+  },
+  "v2020_outer_split_group_counts": {
+    "test": 361,
+    "train": 1522,
+    "validation": 391
+  },
+  "v2020_outer_split_row_counts": {
+    "test": 4604,
+    "train": 20154,
+    "validation": 4776
+  }
+}

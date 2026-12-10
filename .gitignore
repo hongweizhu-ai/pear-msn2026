@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+.env*
+*.log
+*.pt
+*.pth
+*.pkl
+*.npy
+*.npz
+*.csv
+outputs/
+runs/
+checkpoints/
